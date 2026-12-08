@@ -17,8 +17,8 @@ const CONFIG = {
   days: 14,
 
   // Horario de visita (horas de luz útiles) para evaluar viento y marea.
-  visitStart: 10,   // 07:00
-  visitEnd: 19,    // 21:00
+  visitStart: 10,   // 10:00
+  visitEnd: 19,    // 19:00
 
   // Viento (m/s). El viento norte sobre este límite resta fuerte.
   northLimit: 5,
@@ -29,12 +29,12 @@ const CONFIG = {
   northTo: 45,
 
   // Lluvia: solo resta desde aquí (mm en el día) y llega a 0 puntos en rainZero.
-  rainFrom: 10,
-  rainZero: 25,
+  rainFrom: 3,
+  rainZero: 6,
   // Lluvia muy fuerte: sobre rainMaxRegular mm el día no pasa de Regular;
   // sobre rainNoGo mm queda No recomendado. Con null se desactiva.
-  rainMaxRegular: 30,
-  rainNoGo: 40,
+  rainMaxRegular: 8,
+  rainNoGo: 10,
 
   // Marea: alturas (m) para 0 y 35 puntos (marea alta más alta del horario de visita).
   // Con null se calculan solas comparando las dos semanas.
