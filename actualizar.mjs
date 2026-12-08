@@ -11,8 +11,8 @@ import { writeFile } from 'node:fs/promises';
 // ─── CONFIGURACIÓN ──────────────────────────────────────────────
 const CONFIG = {
   // Punto de llegada a la reserva. CONFIRMAR: valores aproximados (Raúl Marín Balmaceda).
-  lat: -43.79,
-  lon: -72.97,
+  lat: -43.77,
+  lon: -72.95,
   timezone: 'America/Santiago',
   days: 14,
 
@@ -31,11 +31,15 @@ const CONFIG = {
   // Lluvia: solo resta desde aquí (mm en el día) y llega a 0 puntos en rainZero.
   rainFrom: 10,
   rainZero: 25,
+  // Lluvia muy fuerte: sobre rainMaxRegular mm el día no pasa de Regular;
+  // sobre rainNoGo mm queda No recomendado. Con null se desactiva.
+  rainMaxRegular: 30,
+  rainNoGo: 40,
 
-  // Marea: alturas (m) para 0 y 35 puntos. Con null se calculan solas
-  // usando la marea alta más baja y la más alta de las dos semanas.
-  tideLow: null,
-  tideHigh: null,
+  // Marea: alturas (m) para 0 y 35 puntos (marea alta más alta del horario de visita).
+  // Con null se calculan solas comparando las dos semanas.
+  tideLow: 1.8,
+  tideHigh: 3.2,
 
   // Categorías
   excellentFrom: 80,
@@ -84,7 +88,7 @@ async function getWeather() {
   const p = new URLSearchParams({
     latitude: CONFIG.lat, longitude: CONFIG.lon, timezone: CONFIG.timezone,
     forecast_days: CONFIG.days, wind_speed_unit: 'ms',
-    hourly: 'temperature_2m,precipitation,weather_code,wind_speed_10m,wind_direction_10m',
+    hourly: 'temperature_2m,precipitation,weather_code,wind_speed_10m,wind_direction_10m,cloud_cover',
     daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,sunrise,sunset',
   });
   const r = await fetch('https://api.open-meteo.com/v1/forecast?' + p);
@@ -124,7 +128,7 @@ async function main() {
   const hourly = W.hourly.time.map((t, i) => ({
     date: t.slice(0, 10), hour: +t.slice(11, 13),
     temp: W.hourly.temperature_2m[i], mm: W.hourly.precipitation[i], code: W.hourly.weather_code[i],
-    ws: W.hourly.wind_speed_10m[i], deg: W.hourly.wind_direction_10m[i],
+    ws: W.hourly.wind_speed_10m[i], deg: W.hourly.wind_direction_10m[i], cloud: W.hourly.cloud_cover ? W.hourly.cloud_cover[i] : null,
   }));
 
   const tideAt = (date, min) => {
@@ -167,6 +171,7 @@ async function main() {
       date, i, dow: DOW[d.getUTCDay()], dowFull: DOW_FULL[d.getUTCDay()], day: d.getUTCDate(), month: MONTHS[d.getUTCMonth()],
       icon: iconFor(W.daily.weather_code[i], mm),
       tmin: Math.round(W.daily.temperature_2m_min[i]), tmax: Math.round(W.daily.temperature_2m_max[i]), mm: r1(mm),
+      cloud: visit.some((x) => x.cloud != null) ? Math.round(visit.reduce((a, x) => a + (x.cloud ?? 0), 0) / visit.length) : null,
       ws: r1(maxWind.ws), deg: Math.round(maxWind.deg), dir: dirOf(maxWind.deg), maxNorth: r1(maxNorth), northHit,
       sunrise: sr, sunset: ss, srMin, ssMin,
       highs: highs.map((e) => ({ t: hhmm(e.min), h: r1(e.h) })), lows: lows.map((e) => ({ t: hhmm(e.min), h: r1(e.h) })),
@@ -182,13 +187,15 @@ async function main() {
     d.tideP = Math.round(35 * clamp(hi === lo ? 1 : (d.best.h - lo) / (hi - lo)));
     d.score = d.windP + d.tideP + d.rainP;
     d.label = d.score >= CONFIG.excellentFrom ? 'Excelente' : d.score >= CONFIG.regularFrom ? 'Regular' : 'No recomendado';
+    if (CONFIG.rainMaxRegular != null && d.mm > CONFIG.rainMaxRegular && d.label === 'Excelente') d.label = 'Regular';
+    if (CONFIG.rainNoGo != null && d.mm > CONFIG.rainNoGo) d.label = 'No recomendado';
 
     const windDesc = d.northHit ? `viento norte de ${dec(d.maxNorth)} m/s`
       : d.ws <= 5 ? `viento suave del ${DIR_WORD[d.dir]}` : `viento de ${dec(d.ws)} m/s del ${DIR_WORD[d.dir]}`;
     const rainDesc = d.mm === 0 ? 'sin lluvia' : d.mm <= CONFIG.rainFrom ? 'poca lluvia' : `${mmTxt(d.mm)} mm de lluvia`;
     const issue = [
       [d.windP / 50, windDesc],
-      [d.tideP / 35, `mareas bajas (la más alta del día llega a ${dec(d.best.h)} m)`],
+      [d.tideP / 35, 'condiciones del mar menos favorables'],
       [d.rainP / 15, `lluvia intensa, ${mmTxt(d.mm)} mm`],
     ].sort((a, b) => a[0] - b[0])[0][1];
     d.verdict = d.label === 'Excelente' ? `Gran día para visitar la reserva: ${windDesc}, marea alta de ${dec(d.best.h)} m y ${rainDesc}.`
@@ -244,6 +251,8 @@ function mockWeather() {
       hourly.weather_code.push(sky === 'partly' && h % 6 === 0 ? 0 : CODE[sky]);
       hourly.wind_speed_10m.push(h >= 7 && h <= 21 ? ws * (0.6 + 0.4 * Math.sin(Math.PI * (h - 7) / 14)) : ws * 0.5);
       hourly.wind_direction_10m.push(deg);
+      hourly.cloud_cover = hourly.cloud_cover || [];
+      hourly.cloud_cover.push({ sun: 10, partly: 45, cloud: 85, rain: 95 }[sky]);
     }
   });
   return { utc_offset_seconds: -3 * 3600, daily, hourly };
