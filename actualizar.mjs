@@ -11,8 +11,8 @@ import { writeFile } from 'node:fs/promises';
 // ─── CONFIGURACIÓN ──────────────────────────────────────────────
 const CONFIG = {
   // Punto de llegada a la reserva. CONFIRMAR: valores aproximados (Raúl Marín Balmaceda).
-  lat: -43.77,
-  lon: -72.95,
+  lat: -43.79,
+  lon: -72.97,
   timezone: 'America/Santiago',
   days: 14,
 
