@@ -1,0 +1,33 @@
+name: Actualizar datos
+
+on:
+  schedule:
+    # Todos los días a las 08:30 UTC (05:30 en Chile con horario de verano)
+    - cron: "30 8 * * *"
+  workflow_dispatch: # permite correrlo a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Descargar clima y mareas y calcular
+        env:
+          WORLDTIDES_KEY: ${{ secrets.WORLDTIDES_KEY }}
+        run: node actualizar.mjs
+
+      - name: Guardar data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "Datos actualizados $(date -u +%Y-%m-%d)"
+          git push
