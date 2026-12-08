@@ -17,8 +17,8 @@ const CONFIG = {
   days: 14,
 
   // Horario de visita (horas de luz útiles) para evaluar viento y marea.
-  visitStart: 7,   // 07:00
-  visitEnd: 21,    // 21:00
+  visitStart: 10,   // 07:00
+  visitEnd: 19,    // 21:00
 
   // Viento (m/s). El viento norte sobre este límite resta fuerte.
   northLimit: 5,
