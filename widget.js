@@ -20,7 +20,7 @@
     '#anihue-cal{font-family:halyard-display,Figtree,system-ui,sans-serif;font-weight:300;letter-spacing:.05em;color:#000;max-width:1120px;margin:0 auto}',
     '#anihue-cal *{box-sizing:border-box}',
     '#anihue-cal .ac-ic{display:inline-block;flex-shrink:0;background-color:currentColor;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}',
-    ICONS.map(function (n) { var u = 'url(' + BASE + 'icons/' + n + '.png)'; return '#anihue-cal .ac-i-' + n + '{-webkit-mask-image:' + u + ';mask-image:' + u + '}'; }).join(''),
+    ICONS.map(function (n) { var u = 'url(' + BASE + n + '.png)'; return '#anihue-cal .ac-i-' + n + '{-webkit-mask-image:' + u + ';mask-image:' + u + '}'; }).join(''),
     '#anihue-cal .ac-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px}',
     '#anihue-cal h2.ac-title{margin:0 0 8px;font-size:42px;line-height:1.1;font-weight:300;letter-spacing:.02em}',
     '#anihue-cal .ac-sub{margin:0;font-size:16px;line-height:1.6;color:#333}',

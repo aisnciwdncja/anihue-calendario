@@ -1,12 +1,12 @@
 // Calendario "¿Cuándo visitarnos?" — Reserva Añihue
 // Descarga el pronóstico de Open-Meteo y las mareas de WorldTides,
-// calcula el puntaje de cada día y guarda docs/data.json.
+// calcula el puntaje de cada día y guarda data.json.
 //
 // Uso:
-//   WORLDTIDES_KEY=tu_clave node scripts/actualizar.mjs   (datos reales)
-//   node scripts/actualizar.mjs --mock                     (datos simulados, sin internet)
+//   WORLDTIDES_KEY=tu_clave node actualizar.mjs   (datos reales)
+//   node actualizar.mjs --mock                     (datos simulados, sin internet)
 
-import { writeFile, mkdir } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 
 // ─── CONFIGURACIÓN ──────────────────────────────────────────────
 const CONFIG = {
@@ -41,7 +41,7 @@ const CONFIG = {
   excellentFrom: 80,
   regularFrom: 45,
 
-  out: 'docs/data.json',
+  out: 'data.json',
 };
 // ────────────────────────────────────────────────────────────────
 
@@ -217,7 +217,6 @@ async function main() {
     best: top,
     days,
   };
-  await mkdir('docs', { recursive: true });
   await writeFile(CONFIG.out, JSON.stringify(data, null, 1));
   console.log(`Listo: ${days.length} días → ${CONFIG.out}`);
   for (const d of days) console.log(`${d.dow} ${d.day}: ${d.score} ${d.label} (viento ${d.windP}, marea ${d.tideP}, lluvia ${d.rainP})`);
