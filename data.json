@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:28:15.806Z",
+ "updated": "2026-12-16T03:51:09.115Z",
  "mock": false,
  "location": {
   "lat": -43.77,
@@ -10,268 +10,14 @@
   3.7
  ],
  "best": [
-  0,
-  10,
-  11
+  1,
+  4,
+  9
  ],
  "days": [
   {
-   "date": "2026-12-15",
-   "i": 0,
-   "dow": "Mar",
-   "dowFull": "Martes",
-   "day": 15,
-   "month": "diciembre",
-   "icon": "rain",
-   "tmin": 12,
-   "tmax": 17,
-   "mm": 0.5,
-   "cloud": 99,
-   "ws": 3.3,
-   "deg": 274,
-   "dir": "O",
-   "maxNorth": 1.3,
-   "northHit": false,
-   "sunrise": "06:03",
-   "sunset": "21:30",
-   "highs": [
-    {
-     "t": "05:41",
-     "h": 2.7
-    },
-    {
-     "t": "18:39",
-     "h": 2.3
-    }
-   ],
-   "lows": [
-    {
-     "t": "12:11",
-     "h": 1
-    }
-   ],
-   "best": {
-    "t": "18:39",
-    "min": 1119,
-    "h": 2.3
-   },
-   "hours": [
-    {
-     "hour": "06:00",
-     "icon": "cloud",
-     "temp": "12°",
-     "ws": "2 m/s",
-     "deg": 104,
-     "tide": "2,7 m"
-    },
-    {
-     "hour": "08:00",
-     "icon": "cloud",
-     "temp": "13°",
-     "ws": "1 m/s",
-     "deg": 78,
-     "tide": "2,3 m"
-    },
-    {
-     "hour": "10:00",
-     "icon": "cloud",
-     "temp": "15°",
-     "ws": "1 m/s",
-     "deg": 355,
-     "tide": "1,5 m"
-    },
-    {
-     "hour": "12:00",
-     "icon": "cloud",
-     "temp": "16°",
-     "ws": "2 m/s",
-     "deg": 303,
-     "tide": "1,0 m"
-    },
-    {
-     "hour": "14:00",
-     "icon": "cloud",
-     "temp": "17°",
-     "ws": "2 m/s",
-     "deg": 298,
-     "tide": "1,3 m"
-    },
-    {
-     "hour": "16:00",
-     "icon": "cloud",
-     "temp": "16°",
-     "ws": "3 m/s",
-     "deg": 265,
-     "tide": "1,8 m"
-    },
-    {
-     "hour": "18:00",
-     "icon": "rain",
-     "temp": "15°",
-     "ws": "2 m/s",
-     "deg": 243,
-     "tide": "2,2 m"
-    },
-    {
-     "hour": "20:00",
-     "icon": "cloud",
-     "temp": "15°",
-     "ws": "1 m/s",
-     "deg": 147,
-     "tide": "2,2 m"
-    }
-   ],
-   "curve": [
-    [
-     300,
-     2.7
-    ],
-    [
-     330,
-     2.7
-    ],
-    [
-     360,
-     2.7
-    ],
-    [
-     390,
-     2.7
-    ],
-    [
-     420,
-     2.6
-    ],
-    [
-     450,
-     2.4
-    ],
-    [
-     480,
-     2.3
-    ],
-    [
-     510,
-     2.1
-    ],
-    [
-     540,
-     1.9
-    ],
-    [
-     570,
-     1.7
-    ],
-    [
-     600,
-     1.5
-    ],
-    [
-     630,
-     1.3
-    ],
-    [
-     660,
-     1.1
-    ],
-    [
-     690,
-     1.1
-    ],
-    [
-     720,
-     1
-    ],
-    [
-     750,
-     1
-    ],
-    [
-     780,
-     1.1
-    ],
-    [
-     810,
-     1.2
-    ],
-    [
-     840,
-     1.3
-    ],
-    [
-     870,
-     1.4
-    ],
-    [
-     900,
-     1.5
-    ],
-    [
-     930,
-     1.7
-    ],
-    [
-     960,
-     1.8
-    ],
-    [
-     990,
-     2
-    ],
-    [
-     1020,
-     2.1
-    ],
-    [
-     1050,
-     2.2
-    ],
-    [
-     1080,
-     2.2
-    ],
-    [
-     1110,
-     2.3
-    ],
-    [
-     1140,
-     2.3
-    ],
-    [
-     1170,
-     2.2
-    ],
-    [
-     1200,
-     2.2
-    ],
-    [
-     1230,
-     2
-    ],
-    [
-     1260,
-     1.9
-    ]
-   ],
-   "windP": 45,
-   "rainP": 15,
-   "tideP": 12,
-   "score": 72,
-   "label": "Regular",
-   "verdict": "Día posible, con precaución. Lo que más pesa: condiciones del mar menos favorables.",
-   "window": {
-    "from": "16:39",
-    "to": "19:00",
-    "fromMin": 999,
-    "toMin": 1140,
-    "why": "Marea alta de 2,3 m a las 18:39, con viento bajo 5 m/s."
-   }
-  },
-  {
    "date": "2026-12-16",
-   "i": 1,
+   "i": 0,
    "dow": "Mié",
    "dowFull": "Miércoles",
    "day": 16,
@@ -279,12 +25,12 @@
    "icon": "heavyrain",
    "tmin": 13,
    "tmax": 15,
-   "mm": 62,
+   "mm": 59.8,
    "cloud": 99,
-   "ws": 7.8,
-   "deg": 347,
-   "dir": "NNO",
-   "maxNorth": 7.8,
+   "ws": 8,
+   "deg": 354,
+   "dir": "N",
+   "maxNorth": 8,
    "northHit": true,
    "sunrise": "06:04",
    "sunset": "21:31",
@@ -316,66 +62,66 @@
    "hours": [
     {
      "hour": "06:00",
-     "icon": "rain",
-     "temp": "14°",
-     "ws": "5 m/s",
+     "icon": "heavyrain",
+     "temp": "13°",
+     "ws": "6 m/s",
      "deg": 4,
      "tide": "2,6 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
-     "temp": "14°",
-     "ws": "6 m/s",
-     "deg": 358,
+     "temp": "13°",
+     "ws": "7 m/s",
+     "deg": 356,
      "tide": "2,4 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
      "temp": "14°",
-     "ws": "6 m/s",
-     "deg": 357,
+     "ws": "8 m/s",
+     "deg": 356,
      "tide": "1,8 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
      "temp": "14°",
-     "ws": "8 m/s",
-     "deg": 353,
+     "ws": "7 m/s",
+     "deg": 345,
      "tide": "1,1 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "14°",
+     "temp": "15°",
      "ws": "7 m/s",
-     "deg": 340,
+     "deg": 342,
      "tide": "1,1 m"
     },
     {
      "hour": "16:00",
      "icon": "heavyrain",
-     "temp": "14°",
+     "temp": "15°",
      "ws": "6 m/s",
-     "deg": 335,
+     "deg": 344,
      "tide": "1,6 m"
     },
     {
      "hour": "18:00",
      "icon": "heavyrain",
      "temp": "14°",
-     "ws": "6 m/s",
-     "deg": 340,
+     "ws": "5 m/s",
+     "deg": 339,
      "tide": "2,1 m"
     },
     {
      "hour": "20:00",
-     "icon": "rain",
-     "temp": "15°",
-     "ws": "3 m/s",
-     "deg": 337,
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "5 m/s",
+     "deg": 319,
      "tide": "2,3 m"
     }
    ],
@@ -513,31 +259,31 @@
      2.2
     ]
    ],
-   "windP": 4,
+   "windP": 1,
    "rainP": 0,
    "tideP": 20,
-   "score": 24,
+   "score": 21,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 62 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 59,8 mm.",
    "window": null
   },
   {
    "date": "2026-12-17",
-   "i": 2,
+   "i": 1,
    "dow": "Jue",
    "dowFull": "Jueves",
    "day": 17,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 13,
-   "tmax": 17,
-   "mm": 38.1,
-   "cloud": 98,
-   "ws": 6.9,
-   "deg": 349,
-   "dir": "N",
-   "maxNorth": 6.9,
-   "northHit": true,
+   "tmin": 12,
+   "tmax": 18,
+   "mm": 32.6,
+   "cloud": 96,
+   "ws": 4.5,
+   "deg": 340,
+   "dir": "NNO",
+   "maxNorth": 4.5,
+   "northHit": false,
    "sunrise": "06:04",
    "sunset": "21:31",
    "highs": [
@@ -568,66 +314,66 @@
    "hours": [
     {
      "hour": "06:00",
-     "icon": "rain",
-     "temp": "13°",
+     "icon": "heavyrain",
+     "temp": "12°",
      "ws": "1 m/s",
-     "deg": 33,
+     "deg": 123,
      "tide": "2,3 m"
     },
     {
      "hour": "08:00",
-     "icon": "cloud",
-     "temp": "14°",
-     "ws": "1 m/s",
-     "deg": 72,
+     "icon": "rain",
+     "temp": "13°",
+     "ws": "2 m/s",
+     "deg": 113,
      "tide": "2,5 m"
     },
     {
      "hour": "10:00",
-     "icon": "rain",
+     "icon": "heavyrain",
      "temp": "15°",
-     "ws": "2 m/s",
-     "deg": 92,
+     "ws": "1 m/s",
+     "deg": 338,
      "tide": "2,0 m"
     },
     {
      "hour": "12:00",
      "icon": "rain",
-     "temp": "17°",
-     "ws": "1 m/s",
-     "deg": 9,
+     "temp": "16°",
+     "ws": "2 m/s",
+     "deg": 306,
      "tide": "1,4 m"
     },
     {
      "hour": "14:00",
      "icon": "rain",
      "temp": "17°",
-     "ws": "0 m/s",
-     "deg": 135,
+     "ws": "2 m/s",
+     "deg": 316,
      "tide": "1,1 m"
     },
     {
      "hour": "16:00",
      "icon": "rain",
      "temp": "17°",
-     "ws": "1 m/s",
-     "deg": 242,
+     "ws": "3 m/s",
+     "deg": 324,
      "tide": "1,4 m"
     },
     {
      "hour": "18:00",
      "icon": "heavyrain",
      "temp": "15°",
-     "ws": "6 m/s",
-     "deg": 351,
+     "ws": "5 m/s",
+     "deg": 340,
      "tide": "2,0 m"
     },
     {
      "hour": "20:00",
      "icon": "heavyrain",
-     "temp": "15°",
-     "ws": "6 m/s",
-     "deg": 347,
+     "temp": "14°",
+     "ws": "3 m/s",
+     "deg": 343,
      "tide": "2,4 m"
     }
    ],
@@ -765,30 +511,30 @@
      2.4
     ]
    ],
-   "windP": 16,
+   "windP": 41,
    "rainP": 0,
    "tideP": 17,
-   "score": 33,
+   "score": 58,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 38,1 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 32,6 mm.",
    "window": null
   },
   {
    "date": "2026-12-18",
-   "i": 3,
+   "i": 2,
    "dow": "Vie",
    "dowFull": "Viernes",
    "day": 18,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 12,
-   "tmax": 17,
-   "mm": 34.9,
-   "cloud": 87,
-   "ws": 7.8,
-   "deg": 334,
+   "tmin": 13,
+   "tmax": 16,
+   "mm": 39.3,
+   "cloud": 77,
+   "ws": 6.3,
+   "deg": 331,
    "dir": "NNO",
-   "maxNorth": 7.8,
+   "maxNorth": 6.3,
    "northHit": true,
    "sunrise": "06:04",
    "sunset": "21:32",
@@ -820,66 +566,66 @@
    "hours": [
     {
      "hour": "06:00",
-     "icon": "rain",
+     "icon": "heavyrain",
      "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 1,
+     "ws": "6 m/s",
+     "deg": 344,
      "tide": "2,0 m"
     },
     {
      "hour": "08:00",
-     "icon": "rain",
-     "temp": "14°",
-     "ws": "3 m/s",
-     "deg": 1,
+     "icon": "heavyrain",
+     "temp": "13°",
+     "ws": "5 m/s",
+     "deg": 341,
      "tide": "2,4 m"
     },
     {
      "hour": "10:00",
-     "icon": "rain",
-     "temp": "15°",
-     "ws": "5 m/s",
-     "deg": 1,
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "4 m/s",
+     "deg": 340,
      "tide": "2,3 m"
     },
     {
      "hour": "12:00",
-     "icon": "rain",
-     "temp": "16°",
-     "ws": "7 m/s",
-     "deg": 344,
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "4 m/s",
+     "deg": 342,
      "tide": "1,7 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "16°",
-     "ws": "8 m/s",
-     "deg": 334,
+     "temp": "15°",
+     "ws": "4 m/s",
+     "deg": 342,
      "tide": "1,2 m"
     },
     {
      "hour": "16:00",
-     "icon": "heavyrain",
-     "temp": "15°",
-     "ws": "7 m/s",
-     "deg": 328,
+     "icon": "rain",
+     "temp": "16°",
+     "ws": "6 m/s",
+     "deg": 331,
      "tide": "1,2 m"
     },
     {
      "hour": "18:00",
-     "icon": "heavyrain",
-     "temp": "14°",
-     "ws": "4 m/s",
-     "deg": 323,
+     "icon": "rain",
+     "temp": "15°",
+     "ws": "6 m/s",
+     "deg": 339,
      "tide": "1,7 m"
     },
     {
      "hour": "20:00",
-     "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "1 m/s",
-     "deg": 343,
+     "icon": "rain",
+     "temp": "14°",
+     "ws": "5 m/s",
+     "deg": 353,
      "tide": "2,4 m"
     }
    ],
@@ -1017,30 +763,30 @@
      2.6
     ]
    ],
-   "windP": 3,
+   "windP": 24,
    "rainP": 0,
    "tideP": 20,
-   "score": 23,
+   "score": 44,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 34,9 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 39,3 mm.",
    "window": null
   },
   {
    "date": "2026-12-19",
-   "i": 4,
+   "i": 3,
    "dow": "Sáb",
    "dowFull": "Sábado",
    "day": 19,
    "month": "diciembre",
    "icon": "heavyrain",
    "tmin": 12,
-   "tmax": 15,
-   "mm": 51.3,
-   "cloud": 98,
-   "ws": 8.6,
-   "deg": 337,
+   "tmax": 14,
+   "mm": 66.6,
+   "cloud": 92,
+   "ws": 7.6,
+   "deg": 339,
    "dir": "NNO",
-   "maxNorth": 8.6,
+   "maxNorth": 7.6,
    "northHit": true,
    "sunrise": "06:05",
    "sunset": "21:33",
@@ -1074,32 +820,32 @@
      "hour": "06:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "8 m/s",
-     "deg": 345,
+     "ws": "7 m/s",
+     "deg": 354,
      "tide": "1,6 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "9 m/s",
-     "deg": 340,
+     "ws": "8 m/s",
+     "deg": 345,
      "tide": "2,2 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "9 m/s",
-     "deg": 337,
+     "ws": "8 m/s",
+     "deg": 339,
      "tide": "2,4 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
-     "temp": "13°",
+     "temp": "14°",
      "ws": "7 m/s",
-     "deg": 331,
+     "deg": 328,
      "tide": "2,1 m"
     },
     {
@@ -1107,31 +853,31 @@
      "icon": "heavyrain",
      "temp": "14°",
      "ws": "6 m/s",
-     "deg": 323,
+     "deg": 320,
      "tide": "1,4 m"
     },
     {
      "hour": "16:00",
-     "icon": "rain",
+     "icon": "heavyrain",
      "temp": "14°",
-     "ws": "5 m/s",
-     "deg": 322,
+     "ws": "6 m/s",
+     "deg": 320,
      "tide": "1,1 m"
     },
     {
      "hour": "18:00",
-     "icon": "rain",
-     "temp": "15°",
+     "icon": "heavyrain",
+     "temp": "14°",
      "ws": "5 m/s",
-     "deg": 333,
+     "deg": 329,
      "tide": "1,4 m"
     },
     {
      "hour": "20:00",
-     "icon": "rain",
-     "temp": "14°",
+     "icon": "heavyrain",
+     "temp": "13°",
      "ws": "4 m/s",
-     "deg": 339,
+     "deg": 317,
      "tide": "2,2 m"
     }
    ],
@@ -1269,17 +1015,17 @@
      2.6
     ]
    ],
-   "windP": 0,
+   "windP": 6,
    "rainP": 0,
    "tideP": 25,
-   "score": 25,
+   "score": 31,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: viento norte de 8,6 m/s.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 66,6 mm.",
    "window": null
   },
   {
    "date": "2026-12-20",
-   "i": 5,
+   "i": 4,
    "dow": "Dom",
    "dowFull": "Domingo",
    "day": 20,
@@ -1287,13 +1033,13 @@
    "icon": "heavyrain",
    "tmin": 12,
    "tmax": 17,
-   "mm": 14.4,
-   "cloud": 73,
-   "ws": 5.4,
-   "deg": 356,
-   "dir": "N",
-   "maxNorth": 5.4,
-   "northHit": true,
+   "mm": 20.2,
+   "cloud": 86,
+   "ws": 4.3,
+   "deg": 338,
+   "dir": "NNO",
+   "maxNorth": 4.3,
+   "northHit": false,
    "sunrise": "06:05",
    "sunset": "21:33",
    "highs": [
@@ -1326,64 +1072,64 @@
      "hour": "06:00",
      "icon": "heavyrain",
      "temp": "12°",
-     "ws": "6 m/s",
-     "deg": 339,
+     "ws": "3 m/s",
+     "deg": 336,
      "tide": "1,2 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 346,
+     "ws": "4 m/s",
+     "deg": 338,
      "tide": "1,8 m"
     },
     {
      "hour": "10:00",
-     "icon": "rain",
+     "icon": "heavyrain",
      "temp": "14°",
      "ws": "4 m/s",
-     "deg": 348,
+     "deg": 338,
      "tide": "2,4 m"
     },
     {
      "hour": "12:00",
-     "icon": "rain",
-     "temp": "15°",
-     "ws": "5 m/s",
-     "deg": 344,
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "3 m/s",
+     "deg": 332,
      "tide": "2,4 m"
     },
     {
      "hour": "14:00",
-     "icon": "rain",
+     "icon": "cloud",
      "temp": "16°",
-     "ws": "5 m/s",
-     "deg": 353,
+     "ws": "4 m/s",
+     "deg": 317,
      "tide": "1,7 m"
     },
     {
      "hour": "16:00",
-     "icon": "sun",
+     "icon": "cloud",
      "temp": "17°",
      "ws": "4 m/s",
-     "deg": 319,
+     "deg": 306,
      "tide": "1,1 m"
     },
     {
      "hour": "18:00",
-     "icon": "sun",
+     "icon": "cloud",
      "temp": "16°",
-     "ws": "2 m/s",
-     "deg": 331,
+     "ws": "3 m/s",
+     "deg": 299,
      "tide": "1,2 m"
     },
     {
      "hour": "20:00",
      "icon": "cloud",
-     "temp": "15°",
-     "ws": "1 m/s",
-     "deg": 11,
+     "temp": "16°",
+     "ws": "3 m/s",
+     "deg": 347,
      "tide": "1,9 m"
     }
    ],
@@ -1521,30 +1267,30 @@
      2.4
     ]
    ],
-   "windP": 35,
+   "windP": 41,
    "rainP": 0,
    "tideP": 17,
-   "score": 52,
+   "score": 58,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 14,4 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 20,2 mm.",
    "window": null
   },
   {
    "date": "2026-12-21",
-   "i": 6,
+   "i": 5,
    "dow": "Lun",
    "dowFull": "Lunes",
    "day": 21,
    "month": "diciembre",
    "icon": "heavyrain",
    "tmin": 12,
-   "tmax": 17,
-   "mm": 21.6,
-   "cloud": 54,
-   "ws": 7.1,
-   "deg": 326,
-   "dir": "NO",
-   "maxNorth": 7.1,
+   "tmax": 16,
+   "mm": 41.9,
+   "cloud": 94,
+   "ws": 8.5,
+   "deg": 351,
+   "dir": "N",
+   "maxNorth": 8.5,
    "northHit": true,
    "sunrise": "06:06",
    "sunset": "21:34",
@@ -1574,64 +1320,64 @@
      "hour": "06:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "3 m/s",
-     "deg": 29,
+     "ws": "9 m/s",
+     "deg": 356,
      "tide": "0,8 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "3 m/s",
-     "deg": 38,
+     "temp": "12°",
+     "ws": "7 m/s",
+     "deg": 348,
      "tide": "1,3 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
-     "temp": "14°",
-     "ws": "3 m/s",
-     "deg": 16,
+     "temp": "13°",
+     "ws": "6 m/s",
+     "deg": 348,
      "tide": "2,2 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
-     "temp": "15°",
-     "ws": "4 m/s",
-     "deg": 342,
+     "temp": "14°",
+     "ws": "8 m/s",
+     "deg": 354,
      "tide": "2,6 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "17°",
-     "ws": "7 m/s",
-     "deg": 328,
+     "temp": "13°",
+     "ws": "8 m/s",
+     "deg": 351,
      "tide": "2,1 m"
     },
     {
      "hour": "16:00",
-     "icon": "rain",
-     "temp": "16°",
-     "ws": "7 m/s",
-     "deg": 326,
+     "icon": "heavyrain",
+     "temp": "15°",
+     "ws": "4 m/s",
+     "deg": 348,
      "tide": "1,3 m"
     },
     {
      "hour": "18:00",
-     "icon": "rain",
-     "temp": "15°",
-     "ws": "5 m/s",
-     "deg": 333,
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "4 m/s",
+     "deg": 336,
      "tide": "0,9 m"
     },
     {
      "hour": "20:00",
-     "icon": "rain",
-     "temp": "14°",
-     "ws": "3 m/s",
-     "deg": 350,
+     "icon": "heavyrain",
+     "temp": "13°",
+     "ws": "4 m/s",
+     "deg": 325,
      "tide": "1,6 m"
     }
    ],
@@ -1769,17 +1515,17 @@
      2.1
     ]
    ],
-   "windP": 13,
+   "windP": 0,
    "rainP": 0,
    "tideP": 20,
-   "score": 33,
+   "score": 20,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 21,6 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: viento norte de 8,5 m/s.",
    "window": null
   },
   {
    "date": "2026-12-22",
-   "i": 7,
+   "i": 6,
    "dow": "Mar",
    "dowFull": "Martes",
    "day": 22,
@@ -1787,12 +1533,12 @@
    "icon": "heavyrain",
    "tmin": 11,
    "tmax": 14,
-   "mm": 68.2,
-   "cloud": 96,
-   "ws": 7.7,
-   "deg": 323,
-   "dir": "NO",
-   "maxNorth": 7.7,
+   "mm": 60.4,
+   "cloud": 100,
+   "ws": 7.1,
+   "deg": 346,
+   "dir": "NNO",
+   "maxNorth": 7.1,
    "northHit": true,
    "sunrise": "06:06",
    "sunset": "21:34",
@@ -1827,23 +1573,23 @@
      "icon": "heavyrain",
      "temp": "12°",
      "ws": "6 m/s",
-     "deg": 355,
+     "deg": 2,
      "tide": "0,7 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
      "temp": "12°",
-     "ws": "6 m/s",
-     "deg": 3,
+     "ws": "7 m/s",
+     "deg": 354,
      "tide": "0,8 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
-     "temp": "12°",
+     "temp": "13°",
      "ws": "7 m/s",
-     "deg": 358,
+     "deg": 349,
      "tide": "1,8 m"
     },
     {
@@ -1851,23 +1597,23 @@
      "icon": "heavyrain",
      "temp": "13°",
      "ws": "7 m/s",
-     "deg": 341,
+     "deg": 343,
      "tide": "2,6 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "8 m/s",
-     "deg": 326,
+     "ws": "7 m/s",
+     "deg": 338,
      "tide": "2,5 m"
     },
     {
      "hour": "16:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "8 m/s",
-     "deg": 322,
+     "ws": "7 m/s",
+     "deg": 332,
      "tide": "1,6 m"
     },
     {
@@ -1875,7 +1621,7 @@
      "icon": "heavyrain",
      "temp": "13°",
      "ws": "7 m/s",
-     "deg": 324,
+     "deg": 326,
      "tide": "0,9 m"
     },
     {
@@ -1883,7 +1629,7 @@
      "icon": "heavyrain",
      "temp": "12°",
      "ws": "6 m/s",
-     "deg": 329,
+     "deg": 321,
      "tide": "1,1 m"
     }
    ],
@@ -2021,17 +1767,17 @@
      1.6
     ]
    ],
-   "windP": 4,
+   "windP": 13,
    "rainP": 0,
    "tideP": 23,
-   "score": 27,
+   "score": 36,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 68,2 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 60,4 mm.",
    "window": null
   },
   {
    "date": "2026-12-23",
-   "i": 8,
+   "i": 7,
    "dow": "Mié",
    "dowFull": "Miércoles",
    "day": 23,
@@ -2039,12 +1785,12 @@
    "icon": "heavyrain",
    "tmin": 10,
    "tmax": 13,
-   "mm": 74.2,
-   "cloud": 100,
-   "ws": 6.5,
-   "deg": 359,
-   "dir": "N",
-   "maxNorth": 6.5,
+   "mm": 74.8,
+   "cloud": 91,
+   "ws": 7.6,
+   "deg": 333,
+   "dir": "NNO",
+   "maxNorth": 7.6,
    "northHit": true,
    "sunrise": "06:07",
    "sunset": "21:35",
@@ -2079,47 +1825,47 @@
      "icon": "heavyrain",
      "temp": "11°",
      "ws": "5 m/s",
-     "deg": 340,
+     "deg": 354,
      "tide": "0,8 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
      "temp": "11°",
-     "ws": "5 m/s",
-     "deg": 347,
+     "ws": "6 m/s",
+     "deg": 350,
      "tide": "0,4 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
-     "temp": "11°",
-     "ws": "5 m/s",
-     "deg": 348,
+     "temp": "12°",
+     "ws": "7 m/s",
+     "deg": 345,
      "tide": "1,2 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
      "temp": "12°",
-     "ws": "6 m/s",
-     "deg": 346,
+     "ws": "7 m/s",
+     "deg": 340,
      "tide": "2,4 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "6 m/s",
-     "deg": 345,
+     "ws": "8 m/s",
+     "deg": 333,
      "tide": "2,7 m"
     },
     {
      "hour": "16:00",
      "icon": "heavyrain",
      "temp": "13°",
-     "ws": "6 m/s",
-     "deg": 348,
+     "ws": "7 m/s",
+     "deg": 327,
      "tide": "2,1 m"
     },
     {
@@ -2127,15 +1873,15 @@
      "icon": "heavyrain",
      "temp": "12°",
      "ws": "6 m/s",
-     "deg": 356,
+     "deg": 314,
      "tide": "1,0 m"
     },
     {
      "hour": "20:00",
      "icon": "heavyrain",
-     "temp": "11°",
-     "ws": "7 m/s",
-     "deg": 1,
+     "temp": "12°",
+     "ws": "5 m/s",
+     "deg": 297,
      "tide": "0,8 m"
     }
    ],
@@ -2273,30 +2019,30 @@
      1.1
     ]
    ],
-   "windP": 21,
+   "windP": 6,
    "rainP": 0,
    "tideP": 25,
-   "score": 46,
+   "score": 31,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 74,2 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 74,8 mm.",
    "window": null
   },
   {
    "date": "2026-12-24",
-   "i": 9,
+   "i": 8,
    "dow": "Jue",
    "dowFull": "Jueves",
    "day": 24,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 11,
-   "tmax": 13,
-   "mm": 97.6,
-   "cloud": 100,
-   "ws": 8.3,
-   "deg": 355,
-   "dir": "N",
-   "maxNorth": 8.3,
+   "tmin": 10,
+   "tmax": 15,
+   "mm": 60.6,
+   "cloud": 97,
+   "ws": 7.2,
+   "deg": 292,
+   "dir": "ONO",
+   "maxNorth": 6.4,
    "northHit": true,
    "sunrise": "06:07",
    "sunset": "21:35",
@@ -2331,63 +2077,63 @@
      "icon": "heavyrain",
      "temp": "11°",
      "ws": "5 m/s",
-     "deg": 343,
+     "deg": 335,
      "tide": "1,2 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
      "temp": "11°",
-     "ws": "7 m/s",
-     "deg": 351,
+     "ws": "4 m/s",
+     "deg": 327,
      "tide": "0,3 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
      "temp": "12°",
-     "ws": "7 m/s",
-     "deg": 355,
+     "ws": "4 m/s",
+     "deg": 312,
      "tide": "0,7 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "7 m/s",
-     "deg": 357,
+     "temp": "13°",
+     "ws": "5 m/s",
+     "deg": 295,
      "tide": "1,9 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "12°",
+     "temp": "14°",
      "ws": "7 m/s",
-     "deg": 359,
+     "deg": 291,
      "tide": "2,8 m"
     },
     {
      "hour": "16:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "8 m/s",
-     "deg": 359,
+     "temp": "14°",
+     "ws": "7 m/s",
+     "deg": 297,
      "tide": "2,5 m"
     },
     {
      "hour": "18:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "8 m/s",
-     "deg": 356,
+     "temp": "13°",
+     "ws": "6 m/s",
+     "deg": 317,
      "tide": "1,4 m"
     },
     {
      "hour": "20:00",
      "icon": "heavyrain",
      "temp": "12°",
-     "ws": "8 m/s",
-     "deg": 353,
+     "ws": "7 m/s",
+     "deg": 339,
      "tide": "0,6 m"
     }
    ],
@@ -2525,30 +2271,30 @@
      0.7
     ]
    ],
-   "windP": 0,
+   "windP": 22,
    "rainP": 0,
    "tideP": 25,
-   "score": 25,
+   "score": 47,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: viento norte de 8,3 m/s.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 60,6 mm.",
    "window": null
   },
   {
    "date": "2026-12-25",
-   "i": 10,
+   "i": 9,
    "dow": "Vie",
    "dowFull": "Viernes",
    "day": 25,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 8,
-   "tmax": 12,
-   "mm": 66.8,
-   "cloud": 97,
-   "ws": 5.2,
-   "deg": 301,
+   "tmin": 11,
+   "tmax": 16,
+   "mm": 51.2,
+   "cloud": 59,
+   "ws": 5.9,
+   "deg": 284,
    "dir": "ONO",
-   "maxNorth": 2.2,
+   "maxNorth": 0,
    "northHit": false,
    "sunrise": "06:08",
    "sunset": "21:35",
@@ -2581,65 +2327,65 @@
     {
      "hour": "06:00",
      "icon": "heavyrain",
-     "temp": "11°",
-     "ws": "2 m/s",
-     "deg": 279,
+     "temp": "12°",
+     "ws": "7 m/s",
+     "deg": 313,
      "tide": "1,9 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
-     "temp": "10°",
-     "ws": "1 m/s",
-     "deg": 319,
+     "temp": "12°",
+     "ws": "6 m/s",
+     "deg": 301,
      "tide": "0,4 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
-     "temp": "10°",
-     "ws": "1 m/s",
-     "deg": 329,
+     "temp": "12°",
+     "ws": "6 m/s",
+     "deg": 293,
      "tide": "0,3 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
-     "temp": "9°",
-     "ws": "3 m/s",
-     "deg": 312,
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 288,
      "tide": "1,4 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "9°",
-     "ws": "5 m/s",
-     "deg": 304,
+     "temp": "15°",
+     "ws": "6 m/s",
+     "deg": 286,
      "tide": "2,5 m"
     },
     {
      "hour": "16:00",
-     "icon": "heavyrain",
-     "temp": "9°",
-     "ws": "5 m/s",
-     "deg": 298,
+     "icon": "rain",
+     "temp": "15°",
+     "ws": "6 m/s",
+     "deg": 283,
      "tide": "2,8 m"
     },
     {
      "hour": "18:00",
-     "icon": "heavyrain",
-     "temp": "9°",
-     "ws": "4 m/s",
-     "deg": 286,
+     "icon": "rain",
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 279,
      "tide": "1,9 m"
     },
     {
      "hour": "20:00",
-     "icon": "heavyrain",
-     "temp": "9°",
-     "ws": "3 m/s",
-     "deg": 262,
+     "icon": "rain",
+     "temp": "13°",
+     "ws": "6 m/s",
+     "deg": 278,
      "tide": "0,8 m"
     }
    ],
@@ -2777,31 +2523,31 @@
      0.6
     ]
    ],
-   "windP": 42,
+   "windP": 41,
    "rainP": 0,
    "tideP": 25,
-   "score": 67,
+   "score": 66,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 66,8 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 51,2 mm.",
    "window": null
   },
   {
    "date": "2026-12-26",
-   "i": 11,
+   "i": 10,
    "dow": "Sáb",
    "dowFull": "Sábado",
    "day": 26,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 8,
-   "tmax": 15,
-   "mm": 17.2,
-   "cloud": 50,
-   "ws": 6.4,
-   "deg": 295,
-   "dir": "ONO",
-   "maxNorth": 1.7,
-   "northHit": false,
+   "tmin": 11,
+   "tmax": 16,
+   "mm": 11.2,
+   "cloud": 87,
+   "ws": 6.1,
+   "deg": 344,
+   "dir": "NNO",
+   "maxNorth": 6.1,
+   "northHit": true,
    "sunrise": "06:08",
    "sunset": "21:36",
    "highs": [
@@ -2832,66 +2578,66 @@
    "hours": [
     {
      "hour": "06:00",
-     "icon": "heavyrain",
-     "temp": "10°",
-     "ws": "1 m/s",
-     "deg": 306,
+     "icon": "rain",
+     "temp": "11°",
+     "ws": "5 m/s",
+     "deg": 330,
      "tide": "2,6 m"
     },
     {
      "hour": "08:00",
-     "icon": "heavyrain",
-     "temp": "11°",
-     "ws": "1 m/s",
-     "deg": 333,
+     "icon": "rain",
+     "temp": "12°",
+     "ws": "5 m/s",
+     "deg": 338,
      "tide": "0,9 m"
     },
     {
      "hour": "10:00",
      "icon": "rain",
      "temp": "12°",
-     "ws": "2 m/s",
-     "deg": 316,
+     "ws": "6 m/s",
+     "deg": 343,
      "tide": "0,2 m"
     },
     {
      "hour": "12:00",
      "icon": "rain",
-     "temp": "13°",
-     "ws": "4 m/s",
-     "deg": 300,
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 345,
      "tide": "0,8 m"
     },
     {
      "hour": "14:00",
      "icon": "rain",
-     "temp": "14°",
+     "temp": "15°",
      "ws": "6 m/s",
-     "deg": 296,
+     "deg": 347,
      "tide": "2,1 m"
     },
     {
      "hour": "16:00",
      "icon": "rain",
-     "temp": "14°",
+     "temp": "15°",
      "ws": "6 m/s",
-     "deg": 295,
+     "deg": 347,
      "tide": "2,8 m"
     },
     {
      "hour": "18:00",
      "icon": "rain",
-     "temp": "14°",
+     "temp": "15°",
      "ws": "6 m/s",
-     "deg": 294,
+     "deg": 345,
      "tide": "2,4 m"
     },
     {
      "hour": "20:00",
      "icon": "rain",
-     "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 295,
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 344,
      "tide": "1,2 m"
     }
    ],
@@ -3029,30 +2775,30 @@
      0.7
     ]
    ],
-   "windP": 40,
+   "windP": 26,
    "rainP": 0,
    "tideP": 25,
-   "score": 65,
+   "score": 51,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 17,2 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 11,2 mm.",
    "window": null
   },
   {
    "date": "2026-12-27",
-   "i": 12,
+   "i": 11,
    "dow": "Dom",
    "dowFull": "Domingo",
    "day": 27,
    "month": "diciembre",
    "icon": "heavyrain",
-   "tmin": 11,
-   "tmax": 15,
-   "mm": 24.8,
-   "cloud": 98,
-   "ws": 7.3,
-   "deg": 337,
+   "tmin": 12,
+   "tmax": 16,
+   "mm": 48,
+   "cloud": 85,
+   "ws": 8.2,
+   "deg": 332,
    "dir": "NNO",
-   "maxNorth": 7.3,
+   "maxNorth": 8.2,
    "northHit": true,
    "sunrise": "06:09",
    "sunset": "21:36",
@@ -3085,65 +2831,65 @@
     {
      "hour": "06:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "7 m/s",
+     "temp": "13°",
+     "ws": "8 m/s",
      "deg": 342,
      "tide": "3,1 m"
     },
     {
      "hour": "08:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "7 m/s",
-     "deg": 337,
+     "temp": "13°",
+     "ws": "8 m/s",
+     "deg": 339,
      "tide": "1,6 m"
     },
     {
      "hour": "10:00",
      "icon": "heavyrain",
-     "temp": "12°",
-     "ws": "7 m/s",
-     "deg": 336,
+     "temp": "13°",
+     "ws": "8 m/s",
+     "deg": 332,
      "tide": "0,4 m"
     },
     {
      "hour": "12:00",
      "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "7 m/s",
-     "deg": 339,
+     "temp": "14°",
+     "ws": "8 m/s",
+     "deg": 321,
      "tide": "0,5 m"
     },
     {
      "hour": "14:00",
      "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "7 m/s",
-     "deg": 340,
+     "temp": "14°",
+     "ws": "8 m/s",
+     "deg": 310,
      "tide": "1,6 m"
     },
     {
      "hour": "16:00",
      "icon": "rain",
      "temp": "14°",
-     "ws": "6 m/s",
-     "deg": 338,
+     "ws": "7 m/s",
+     "deg": 304,
      "tide": "2,6 m"
     },
     {
      "hour": "18:00",
      "icon": "rain",
-     "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 331,
+     "temp": "14°",
+     "ws": "7 m/s",
+     "deg": 302,
      "tide": "2,7 m"
     },
     {
      "hour": "20:00",
      "icon": "rain",
      "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 320,
+     "ws": "6 m/s",
+     "deg": 303,
      "tide": "1,7 m"
     }
    ],
@@ -3281,30 +3027,30 @@
      1.2
     ]
    ],
-   "windP": 10,
+   "windP": 0,
    "rainP": 0,
    "tideP": 25,
-   "score": 35,
+   "score": 25,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 24,8 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: viento norte de 8,2 m/s.",
    "window": null
   },
   {
    "date": "2026-12-28",
-   "i": 13,
+   "i": 12,
    "dow": "Lun",
    "dowFull": "Lunes",
    "day": 28,
    "month": "diciembre",
    "icon": "heavyrain",
    "tmin": 12,
-   "tmax": 14,
-   "mm": 62,
-   "cloud": 100,
-   "ws": 7.4,
+   "tmax": 17,
+   "mm": 15.8,
+   "cloud": 73,
+   "ws": 7.2,
    "deg": 335,
    "dir": "NNO",
-   "maxNorth": 7.4,
+   "maxNorth": 7.2,
    "northHit": true,
    "sunrise": "06:10",
    "sunset": "21:36",
@@ -3336,66 +3082,66 @@
    "hours": [
     {
      "hour": "06:00",
-     "icon": "heavyrain",
+     "icon": "rain",
      "temp": "13°",
-     "ws": "8 m/s",
-     "deg": 338,
+     "ws": "6 m/s",
+     "deg": 328,
      "tide": "3,3 m"
     },
     {
      "hour": "08:00",
-     "icon": "heavyrain",
+     "icon": "rain",
      "temp": "13°",
-     "ws": "8 m/s",
-     "deg": 337,
+     "ws": "7 m/s",
+     "deg": 329,
      "tide": "2,2 m"
     },
     {
      "hour": "10:00",
-     "icon": "heavyrain",
-     "temp": "13°",
+     "icon": "rain",
+     "temp": "14°",
      "ws": "7 m/s",
-     "deg": 335,
+     "deg": 331,
      "tide": "0,9 m"
     },
     {
      "hour": "12:00",
-     "icon": "heavyrain",
-     "temp": "13°",
+     "icon": "rain",
+     "temp": "15°",
      "ws": "7 m/s",
-     "deg": 331,
+     "deg": 334,
      "tide": "0,4 m"
     },
     {
      "hour": "14:00",
-     "icon": "heavyrain",
-     "temp": "14°",
+     "icon": "rain",
+     "temp": "16°",
      "ws": "7 m/s",
-     "deg": 327,
+     "deg": 335,
      "tide": "1,1 m"
     },
     {
      "hour": "16:00",
-     "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "6 m/s",
-     "deg": 324,
+     "icon": "rain",
+     "temp": "16°",
+     "ws": "7 m/s",
+     "deg": 334,
      "tide": "2,2 m"
     },
     {
      "hour": "18:00",
-     "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "6 m/s",
-     "deg": 321,
+     "icon": "rain",
+     "temp": "15°",
+     "ws": "7 m/s",
+     "deg": 329,
      "tide": "2,7 m"
     },
     {
      "hour": "20:00",
-     "icon": "heavyrain",
-     "temp": "13°",
-     "ws": "5 m/s",
-     "deg": 319,
+     "icon": "rain",
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 323,
      "tide": "2,2 m"
     }
    ],
@@ -3533,12 +3279,260 @@
      1.7
     ]
    ],
-   "windP": 9,
+   "windP": 12,
    "rainP": 0,
    "tideP": 23,
-   "score": 32,
+   "score": 35,
    "label": "No recomendado",
-   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 62 mm.",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: lluvia intensa, 15,8 mm.",
+   "window": null
+  },
+  {
+   "date": "2026-12-29",
+   "i": 13,
+   "dow": "Mar",
+   "dowFull": "Martes",
+   "day": 29,
+   "month": "diciembre",
+   "icon": "heavyrain",
+   "tmin": 12,
+   "tmax": 15,
+   "mm": 96.2,
+   "cloud": 100,
+   "ws": 8.9,
+   "deg": 338,
+   "dir": "NNO",
+   "maxNorth": 8.9,
+   "northHit": true,
+   "sunrise": "06:11",
+   "sunset": "21:36",
+   "highs": [
+    {
+     "t": "06:06",
+     "h": 3.1
+    },
+    {
+     "t": "18:55",
+     "h": 2.7
+    }
+   ],
+   "lows": [
+    {
+     "t": "12:33",
+     "h": 0.6
+    }
+   ],
+   "best": {
+    "t": "18:55",
+    "min": 1135,
+    "h": 2.7
+   },
+   "hours": [
+    {
+     "hour": "06:00",
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "7 m/s",
+     "deg": 332,
+     "tide": "3,1 m"
+    },
+    {
+     "hour": "08:00",
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "6 m/s",
+     "deg": 337,
+     "tide": "2,6 m"
+    },
+    {
+     "hour": "10:00",
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "7 m/s",
+     "deg": 340,
+     "tide": "1,4 m"
+    },
+    {
+     "hour": "12:00",
+     "icon": "heavyrain",
+     "temp": "15°",
+     "ws": "8 m/s",
+     "deg": 339,
+     "tide": "0,7 m"
+    },
+    {
+     "hour": "14:00",
+     "icon": "heavyrain",
+     "temp": "15°",
+     "ws": "9 m/s",
+     "deg": 338,
+     "tide": "0,9 m"
+    },
+    {
+     "hour": "16:00",
+     "icon": "heavyrain",
+     "temp": "15°",
+     "ws": "8 m/s",
+     "deg": 334,
+     "tide": "1,8 m"
+    },
+    {
+     "hour": "18:00",
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "5 m/s",
+     "deg": 319,
+     "tide": "2,6 m"
+    },
+    {
+     "hour": "20:00",
+     "icon": "heavyrain",
+     "temp": "14°",
+     "ws": "2 m/s",
+     "deg": 268,
+     "tide": "2,6 m"
+    }
+   ],
+   "curve": [
+    [
+     300,
+     3
+    ],
+    [
+     330,
+     3.1
+    ],
+    [
+     360,
+     3.1
+    ],
+    [
+     390,
+     3.1
+    ],
+    [
+     420,
+     3
+    ],
+    [
+     450,
+     2.9
+    ],
+    [
+     480,
+     2.6
+    ],
+    [
+     510,
+     2.4
+    ],
+    [
+     540,
+     2.1
+    ],
+    [
+     570,
+     1.8
+    ],
+    [
+     600,
+     1.4
+    ],
+    [
+     630,
+     1.2
+    ],
+    [
+     660,
+     0.9
+    ],
+    [
+     690,
+     0.8
+    ],
+    [
+     720,
+     0.7
+    ],
+    [
+     750,
+     0.6
+    ],
+    [
+     780,
+     0.6
+    ],
+    [
+     810,
+     0.7
+    ],
+    [
+     840,
+     0.9
+    ],
+    [
+     870,
+     1.1
+    ],
+    [
+     900,
+     1.3
+    ],
+    [
+     930,
+     1.5
+    ],
+    [
+     960,
+     1.8
+    ],
+    [
+     990,
+     2
+    ],
+    [
+     1020,
+     2.3
+    ],
+    [
+     1050,
+     2.5
+    ],
+    [
+     1080,
+     2.6
+    ],
+    [
+     1110,
+     2.7
+    ],
+    [
+     1140,
+     2.7
+    ],
+    [
+     1170,
+     2.7
+    ],
+    [
+     1200,
+     2.6
+    ],
+    [
+     1230,
+     2.4
+    ],
+    [
+     1260,
+     2.2
+    ]
+   ],
+   "windP": 0,
+   "rainP": 0,
+   "tideP": 23,
+   "score": 23,
+   "label": "No recomendado",
+   "verdict": "Mejor elegir otro día. Lo que más pesa: viento norte de 8,9 m/s.",
    "window": null
   }
  ]
